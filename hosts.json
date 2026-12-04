@@ -1,9 +1,8 @@
 {
  "v": 1,
- "ts": 1796403668,
+ "ts": 1796404042,
  "hosts": [
-  "https://majed-thmanyah-cdn.site",
   "https://thmanyah-ass.site"
  ],
- "sig": "MEUCIQD1EFZ7PK6Bb2vQ3diO2oYFg5qDgEd04EntunNAV1fgVgIgIoqVrvCq06l4eiWLpWCAquAcR43eEnWl8Nl2me+kWd0="
+ "sig": "MEQCIFXWQCZdNYLTUmPw4gz73BovIEjpejwOQYDNas26dx9mAiBE/hIHais7XEhXzYypA7JssS0vXD+zDZN/nuYDDDCblg=="
 }
