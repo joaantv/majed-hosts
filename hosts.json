@@ -1,8 +1,9 @@
 {
  "v": 1,
- "ts": 1797158088,
+ "ts": 1797779438,
  "hosts": [
-  "https://majed-yalla-vps-1.site"
+  "https://majed-yalla-vps-1.site",
+  "https://yalla-vps-majed-2.site"
  ],
- "sig": "MEUCIAZENUGaUQyQriRAlrUPf3xpKdHYMFKAWa8Aj7xjJcqvAiEA01bPXiOiPV9V/NAmz3IARuQ8oWKEMEdH7xRiUmb1hcA="
+ "sig": "MEUCIQDtyo/z/6ChBCjiFeK4DAalmdOnVQ4PqvO1nahx4dvNwwIgZPQDy2N9aFRHxCXfcIUb3bOW7Iq4uS+7OlU7oZZ+tdw="
 }

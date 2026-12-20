@@ -2,3 +2,4 @@
 # تضيف سطر = هوست جديد. تحذف سطر = التطبيق يوقف يستخدمه.
 # بعد التعديل شغّل: نشر-الهوستات.cmd
 https://majed-yalla-vps-1.site
+https://yalla-vps-majed-2.site
