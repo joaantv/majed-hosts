@@ -1,9 +1,10 @@
 {
  "v": 1,
- "ts": 1797779438,
+ "ts": 1797785744,
  "hosts": [
   "https://majed-yalla-vps-1.site",
-  "https://yalla-vps-majed-2.site"
+  "https://yalla-vps-majed-2.site",
+  "https://joaantv-majedspor-4.site"
  ],
- "sig": "MEUCIQDtyo/z/6ChBCjiFeK4DAalmdOnVQ4PqvO1nahx4dvNwwIgZPQDy2N9aFRHxCXfcIUb3bOW7Iq4uS+7OlU7oZZ+tdw="
+ "sig": "MEQCID8fKWJuxGEx0p92ZcmmAQlmOcdDJrF4s+07iWiNW2FNAiBzSXRDthbE+hCp4OK16mEpiCNrsPXEquMEVWPKJn22ww=="
 }
