@@ -1,11 +1,12 @@
 {
  "v": 1,
- "ts": 1797791300,
+ "ts": 1797880472,
  "hosts": [
   "https://majed-yalla-vps-1.site",
   "https://yalla-vps-majed-2.site",
   "https://joaantv-majedspor-4.site",
-  "https://alhashmi-majed-kkkk-5.site"
+  "https://alhashmi-majed-kkkk-5.site",
+  "https://alhashmi-ma454-6.site"
  ],
- "sig": "MEUCIQCnVwUs7d3xods2V8PVWBlLpSgNUshCvlf6Y6uDGVEIAgIgUJ0YdgGdkvhW6NSwIAkSPyR4TQDwKXo3UgXUIkaqIfs="
+ "sig": "MEUCIF/5+ZXK1fR3oNY/+C2udRZzTqf+Fpqxplvbtw2n7aENAiEArpNWVgKrFKqbP6snyaKYiclDviDvBzFgEaI9Y7ULER4="
 }
