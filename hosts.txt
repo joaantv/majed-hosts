@@ -2,6 +2,7 @@
 # تضيف سطر = هوست جديد. تحذف سطر = التطبيق يوقف يستخدمه.
 # بعد التعديل شغّل: نشر-الهوستات.cmd
 # 2026-12-25: الترتيب تغيّر — الهوستات اللي تشتغل بالسعودية أول (5 و6)، لأن 1 و4 محجوبة هناك والتطبيق ينتظر عليها.
+https://thmanyah-koooooras-7.site
 https://alhashmi-majed-kkkk-5.site
 https://alhashmi-ma454-6.site
 https://yalla-vps-majed-2.site
