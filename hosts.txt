@@ -1,10 +1,11 @@
 # هوستات التطبيق — هوست في كل سطر، الأول هو الأساسي.
 # تضيف سطر = هوست جديد. تحذف سطر = التطبيق يوقف يستخدمه.
 # بعد التعديل شغّل: نشر-الهوستات.cmd
-# 2026-12-31: أضيف sisuie-aai.site احتياطي (الثاني بعد الهوست 7).
+# 2026-12-31: أضيف sisuie-aai.site ثم grujwi-sidid.site احتياطيين (الثاني والثالث بعد الهوست 7). القائمة الآن 8 = الحد الأقصى.
 # 2026-12-25: الترتيب تغيّر — الهوستات اللي تشتغل بالسعودية أول (5 و6)، لأن 1 و4 محجوبة هناك والتطبيق ينتظر عليها.
 https://thmanyah-koooooras-7.site
 https://sisuie-aai.site
+https://grujwi-sidid.site
 https://alhashmi-majed-kkkk-5.site
 https://alhashmi-ma454-6.site
 https://yalla-vps-majed-2.site
